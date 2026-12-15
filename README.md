@@ -14,6 +14,7 @@ Statische website van Shorrt Video Marketing, overgezet van Webflow naar GitHub 
 | `assets/img`, `video`, `lottie`, `docs`, `fonts` | Alle media, lokaal gehost. |
 | `assets/lijsten` | Vervolgpagina's van de portfoliolijst ("Show more" en filters) op /agencies, /animatievideo en /explainer. |
 | `video-filter.html`, `fiverr-aanpassing-backup.html` | Enkel een doorverwijzing naar /agencies (oude mailings). |
+| `animatievideos.html` | Enkel een doorverwijzing naar /animatievideo (oude link, stond ook zo in Webflow). |
 
 Alle paden zijn relatief, zodat de site zowel in de submap van github.io als op shorrt.be werkt.
 Alleen `404.html` gebruikt een `<base>`, omdat die pagina ook op diepere adressen verschijnt.
