@@ -3,7 +3,7 @@
 Statische website van Shorrt Video Marketing, overgezet van Webflow naar GitHub Pages.
 
 - **Testadres:** https://ruben268.github.io/shorrt-website/
-- **Definitief adres (nog niet omgezet):** https://shorrt.be/
+- **Definitief adres:** https://shorrt.be/ (ingesteld via `CNAME`)
 
 ## Opbouw
 
