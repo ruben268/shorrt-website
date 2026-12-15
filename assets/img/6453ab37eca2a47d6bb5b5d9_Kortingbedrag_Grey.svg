@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 23.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 85.11 17.7" style="enable-background:new 0 0 85.11 17.7;" xml:space="preserve">
+<style type="text/css">
+	.st0{clip-path:url(#SVGID_2_);}
+	.st1{fill:#E2E2E1;}
+	.st2{font-family:'Montserrat-Bold';}
+	.st3{font-size:23px;}
+</style>
+<g>
+	<defs>
+		<rect id="SVGID_1_" y="0" width="85.11" height="17.7"/>
+	</defs>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_1_"  style="overflow:visible;"/>
+	</clipPath>
+	<g class="st0">
+		<text transform="matrix(1 0 0 1 1.2793 17.066)"><tspan x="0" y="0" class="st1 st2 st3">€ </tspan><tspan x="25.37" y="0" class="st1 st2 st3">5</tspan><tspan x="38.8" y="0" class="st1 st2 st3">535</tspan></text>
+	</g>
+</g>
+<rect x="0.71" y="8.81" transform="matrix(0.9937 -0.1123 0.1123 0.9937 -0.8078 4.8408)" class="st1" width="83.76" height="1.57"/>
+</svg>
